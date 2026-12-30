@@ -1,0 +1,5 @@
+[project]
+name = "hl-voice-spellcaster"
+version = "1.1.0"
+description = "Offline spell alias resolver and ASR profile planner for Hogwarts Legacy Voice Mod"
+requires-python = ">=3.10"
